@@ -456,6 +456,9 @@ footer p {
 .project-specifications {
   display: flex;
   gap: 0.1rem;
+  align-items: baseline;
+  flex-shrink: 0;
+  white-space: nowrap;
 }
 
 .hitech-img {
